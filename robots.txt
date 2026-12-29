@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /$
+Disallow: /portfolio/
+Disallow: /profile/
+Disallow: /impact/
+
+Sitemap: https://anuragkhare.in/sitemap.xml
