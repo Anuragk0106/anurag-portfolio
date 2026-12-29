@@ -2,11 +2,64 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta name="robots" content="noindex, nofollow">
-  <meta http-equiv="refresh" content="0; url=presales/">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1622">
   <title>Anurag Khare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: radial-gradient(ellipse 75% 55% at 70% 35%, #132A3A 0%, #0B1622 65%);
+      color: #F4F1EA;
+      font-family: 'DM Sans', sans-serif;
+    }
+    .card {
+      max-width: 440px;
+      width: 100%;
+      padding: 40px 36px;
+      background: rgba(19, 42, 58, 0.72);
+      border: 1px solid rgba(201, 164, 92, 0.34);
+      box-shadow: 0 24px 60px rgba(2, 8, 13, 0.65);
+      text-align: center;
+    }
+    .mark {
+      width: 56px; height: 56px; margin: 0 auto 20px;
+      border-radius: 50%; border: 1px solid #C9A45C;
+      display: grid; place-items: center;
+      font: italic 600 30px 'Playfair Display', Georgia, serif;
+      color: #C9A45C;
+    }
+    h1 { font: 700 30px/1.15 'Playfair Display', Georgia, serif; margin-bottom: 10px; }
+    h1 span { color: #C9A45C; }
+    .rule { width: 48px; height: 2px; background: #C9A45C; margin: 0 auto 16px; }
+    p { font: 400 11px/1.6 'DM Mono', monospace; color: #93A6AA; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 26px; }
+    .actions { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; }
+    a {
+      display: inline-block; padding: 11px 18px;
+      font: 600 12px 'DM Sans', sans-serif; text-decoration: none;
+      transition: transform 0.18s ease, opacity 0.18s ease;
+    }
+    .primary { background: #C9A45C; color: #0B1622; }
+    .secondary { border: 1px solid #3A5761; color: #F4F1EA; }
+    a:hover { transform: translateY(-2px); opacity: 0.92; }
+  </style>
 </head>
-<body style="background:#0B1622;color:#F4F1EA;font-family:sans-serif;display:grid;place-items:center;height:100vh;margin:0;">
-  <a href="presales/" style="color:#C9A45C;">Open Portfolio</a>
+<body>
+  <main class="card">
+    <div class="mark">A<span>.</span></div>
+    <h1>Anurag <span>Khare.</span></h1>
+    <div class="rule"></div>
+    <p>Nagpur, India · Open to Conversations</p>
+    <div class="actions">
+      <a class="primary" href="mailto:anuragkhare341@gmail.com">Get in touch ↗</a>
+      <a class="secondary" href="https://linkedin.com/in/anurag-khare0106" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+    </div>
+  </main>
 </body>
 </html>
